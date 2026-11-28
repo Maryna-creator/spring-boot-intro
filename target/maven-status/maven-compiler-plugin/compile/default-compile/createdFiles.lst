@@ -1,0 +1,7 @@
+mate\academy\service\BookService.class
+mate\academy\repository\BookRepository.class
+mate\academy\Application.class
+mate\academy\service\impl\BookServiceImpl.class
+mate\academy\config\AppConfig.class
+mate\academy\repository\impl\BookRepositoryImpl.class
+mate\academy\model\Book.class
