@@ -31,8 +31,7 @@ public class Book {
     @Column(nullable = false)
     private BigDecimal price;
     private String description;
-    @Column(name = "cover_image")
     private String coverImage;
-    @Column(name = "is_deleted", nullable = false)
-    private boolean deleted;
+    @Column(nullable = false)
+    private boolean isDeleted;
 }
