@@ -23,8 +23,12 @@ public class CustomGlobalExceptionHandler extends ResponseEntityExceptionHandler
     private static final String ERRORS = "errors";
 
     @ExceptionHandler(EntityNotFoundException.class)
-    public ResponseEntity<String> handleEntityNotFoundException(EntityNotFoundException ex) {
-        return new ResponseEntity<>(ex.getMessage(), HttpStatus.NOT_FOUND);
+    public ResponseEntity<Object> handleEntityNotFoundException(EntityNotFoundException ex) {
+        Map<String, Object> body = new LinkedHashMap<>();
+        body.put(NOW_TIME, LocalDateTime.now());
+        body.put(HTTP_STATUS, HttpStatus.NOT_FOUND);
+        body.put(ERRORS, ex.getMessage());
+        return new ResponseEntity<>(body, HttpStatus.NOT_FOUND);
     }
 
     @Override
