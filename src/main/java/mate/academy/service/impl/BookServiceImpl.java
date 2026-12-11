@@ -1,6 +1,5 @@
 package mate.academy.service.impl;
 
-import java.util.List;
 import lombok.RequiredArgsConstructor;
 import mate.academy.dto.BookDto;
 import mate.academy.dto.BookSearchParametersDto;
@@ -11,6 +10,8 @@ import mate.academy.model.Book;
 import mate.academy.repository.book.BookRepository;
 import mate.academy.repository.book.BookSpecificationBuilder;
 import mate.academy.service.BookService;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 
 @Service
@@ -27,10 +28,8 @@ public class BookServiceImpl implements BookService {
     }
 
     @Override
-    public List<BookDto> findAll() {
-        return bookRepository.findAll().stream()
-                .map(bookMapper::toDto)
-                .toList();
+    public Page<BookDto> findAll(Pageable pageable) {
+        return bookRepository.findAll(pageable).map(bookMapper::toDto);
     }
 
     @Override
@@ -56,9 +55,8 @@ public class BookServiceImpl implements BookService {
 
     }
 
-    public List<BookDto> search(BookSearchParametersDto param) {
-        return bookRepository.findAll(bookSpecificationBuilder.build(param)).stream()
-                .map(bookMapper::toDto)
-                .toList();
+    public Page<BookDto> search(BookSearchParametersDto param, Pageable pageable) {
+        return bookRepository.findAll(bookSpecificationBuilder.build(param), pageable)
+                .map(bookMapper::toDto);
     }
 }
