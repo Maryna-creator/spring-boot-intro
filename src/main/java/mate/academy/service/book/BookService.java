@@ -1,8 +1,8 @@
-package mate.academy.service;
+package mate.academy.service.book;
 
-import mate.academy.dto.BookDto;
-import mate.academy.dto.BookSearchParametersDto;
-import mate.academy.dto.CreateBookRequestDto;
+import mate.academy.dto.book.BookDto;
+import mate.academy.dto.book.BookSearchParametersDto;
+import mate.academy.dto.book.CreateBookRequestDto;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 
