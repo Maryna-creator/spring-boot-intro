@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - changeSet:
+      id: modify-roles-name-to-varchar
+      author: mate.academy
+      changes:
+        - sql:
+            sql: ALTER TABLE roles MODIFY COLUMN name VARCHAR(255) NOT NULL;
+        - sql:
+            sql: UPDATE roles SET name = UPPER(name);
