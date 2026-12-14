@@ -40,18 +40,13 @@
   </component>
   <component name="DBNavigator.Project.DatabaseConsoleManager">
     <connection id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" />
-    <connection id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263">
-      <console name="Connection 1 1" type="STANDARD" schema="test2" session="Main"><![CDATA[UPDATE databasechangeloglock SET LOCKED = 0, LOCKGRANTED = NULL, LOCKEDBY = NULL WHERE ID = 1;
-COMMIT;]]></console>
-    </connection>
+    <connection id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" />
   </component>
   <component name="DBNavigator.Project.DatabaseEditorStateManager">
     <last-used-providers />
   </component>
   <component name="DBNavigator.Project.DatabaseFileManager">
-    <open-files>
-      <object connection-id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" object-ref="consoles/Connection 1 1" />
-    </open-files>
+    <open-files />
   </component>
   <component name="DBNavigator.Project.DatabasePrerequisiteManager">
     <prerequisites />
