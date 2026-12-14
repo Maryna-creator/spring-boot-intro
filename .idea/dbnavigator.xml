@@ -6,24 +6,24 @@
   </component>
   <component name="DBNavigator.Project.DataEditorManager">
     <record-view-column-sorting-type value="BY_INDEX" />
-    <value-preview-text-wrapping value="true" />
+    <value-preview-text-wrapping value="false" />
     <value-preview-pinned value="false" />
   </component>
   <component name="DBNavigator.Project.DatabaseAssistantManager">
     <assistants>
-      <assistant-state connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
-        <tools />
-        <mcp-servers />
-      </assistant-state>
       <assistant-state connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" assistant-type="SELECT_AI" default-profile-name="" selected-chat-id="" availability="UNAVAILABLE" acknowledgement="NONE">
         <tools />
         <mcp-servers />
       </assistant-state>
-      <assistant-state connection-id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
+      <assistant-state connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
         <tools />
         <mcp-servers />
       </assistant-state>
       <assistant-state connection-id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" assistant-type="SELECT_AI" default-profile-name="" selected-chat-id="" availability="UNAVAILABLE" acknowledgement="NONE">
+        <tools />
+        <mcp-servers />
+      </assistant-state>
+      <assistant-state connection-id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
         <tools />
         <mcp-servers />
       </assistant-state>
@@ -64,6 +64,15 @@
     </filter-actions>
     <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test.users" active-filter-id="06e1691e-454c-4073-9dd9-b7791dc339c2">
       <filter id="06e1691e-454c-4073-9dd9-b7791dc339c2" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
+    </filter-actions>
+    <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test2.books" active-filter-id="94e35132-c5a4-4623-bef6-2ad98fad3030">
+      <filter id="94e35132-c5a4-4623-bef6-2ad98fad3030" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
+    </filter-actions>
+    <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test2.users_roles" active-filter-id="05dc821b-6160-488c-aaa0-9dc9249762d6">
+      <filter id="05dc821b-6160-488c-aaa0-9dc9249762d6" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
+    </filter-actions>
+    <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test2.roles" active-filter-id="eff0a382-0101-43e7-a0bc-8d84cecd74b1">
+      <filter id="eff0a382-0101-43e7-a0bc-8d84cecd74b1" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
     </filter-actions>
     <filter-actions connection-id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" dataset="test2.users" active-filter-id="7d11ee95-0185-4328-9757-c3c09762e257">
       <filter id="7d11ee95-0185-4328-9757-c3c09762e257" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
