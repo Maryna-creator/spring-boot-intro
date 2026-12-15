@@ -46,7 +46,10 @@
     <last-used-providers />
   </component>
   <component name="DBNavigator.Project.DatabaseFileManager">
-    <open-files />
+    <open-files>
+      <object connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" object-ref="schemas/test2/tables/users" />
+      <object connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" object-ref="schemas/test2/tables/users_roles" />
+    </open-files>
   </component>
   <component name="DBNavigator.Project.DatabasePrerequisiteManager">
     <prerequisites />
