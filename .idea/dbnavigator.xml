@@ -47,8 +47,7 @@
   </component>
   <component name="DBNavigator.Project.DatabaseFileManager">
     <open-files>
-      <object connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" object-ref="schemas/test2/tables/users" />
-      <object connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" object-ref="schemas/test2/tables/users_roles" />
+      <object connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" object-ref="schemas/test2/tables/books" />
     </open-files>
   </component>
   <component name="DBNavigator.Project.DatabasePrerequisiteManager">
@@ -59,11 +58,17 @@
     <connection id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" />
   </component>
   <component name="DBNavigator.Project.DatasetFilterManager">
+    <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test2.categories" active-filter-id="40debac6-9fda-4bd3-acef-7d29b6cfaec9">
+      <filter id="40debac6-9fda-4bd3-acef-7d29b6cfaec9" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
+    </filter-actions>
     <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test.booksss" active-filter-id="e458385b-685e-4c12-b0e5-4deaebfe4c4f">
       <filter id="e458385b-685e-4c12-b0e5-4deaebfe4c4f" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
     </filter-actions>
     <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test2.users" active-filter-id="761b8d4a-af6b-42cd-b8d5-c23cfe55a4da">
       <filter id="761b8d4a-af6b-42cd-b8d5-c23cfe55a4da" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
+    </filter-actions>
+    <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test2.books_categories" active-filter-id="f8225be8-9fa5-4ef0-a2ac-e76806fdd3ec">
+      <filter id="f8225be8-9fa5-4ef0-a2ac-e76806fdd3ec" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
     </filter-actions>
     <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test.users" active-filter-id="06e1691e-454c-4073-9dd9-b7791dc339c2">
       <filter id="06e1691e-454c-4073-9dd9-b7791dc339c2" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
