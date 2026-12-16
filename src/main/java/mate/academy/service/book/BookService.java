@@ -1,6 +1,7 @@
 package mate.academy.service.book;
 
 import mate.academy.dto.book.BookDto;
+import mate.academy.dto.book.BookDtoWithoutCategoryIds;
 import mate.academy.dto.book.BookSearchParametersDto;
 import mate.academy.dto.book.CreateBookRequestDto;
 import org.springframework.data.domain.Page;
@@ -19,4 +20,6 @@ public interface BookService {
     BookDto update(Long id, CreateBookRequestDto requestDto);
 
     Page<BookDto> search(BookSearchParametersDto param, Pageable pageable);
+
+    Page<BookDtoWithoutCategoryIds> getBooksByCategoryId(Long id, Pageable pageable);
 }

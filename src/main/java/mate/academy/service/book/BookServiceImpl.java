@@ -2,6 +2,7 @@ package mate.academy.service.book;
 
 import lombok.RequiredArgsConstructor;
 import mate.academy.dto.book.BookDto;
+import mate.academy.dto.book.BookDtoWithoutCategoryIds;
 import mate.academy.dto.book.BookSearchParametersDto;
 import mate.academy.dto.book.CreateBookRequestDto;
 import mate.academy.exception.EntityNotFoundException;
@@ -57,5 +58,11 @@ public class BookServiceImpl implements BookService {
     public Page<BookDto> search(BookSearchParametersDto param, Pageable pageable) {
         return bookRepository.findAll(bookSpecificationBuilder.build(param), pageable)
                 .map(bookMapper::toDto);
+    }
+
+    @Override
+    public Page<BookDtoWithoutCategoryIds> getBooksByCategoryId(Long id, Pageable pageable) {
+        return bookRepository.findAllByCategoryId(id, pageable)
+                .map(bookMapper::toDtoWithoutCategories);
     }
 }

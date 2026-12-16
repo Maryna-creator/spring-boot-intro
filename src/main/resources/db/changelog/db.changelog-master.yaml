@@ -11,3 +11,11 @@ databaseChangeLog:
       file: db/changelog/changes/05-assign-roles-to-existing-users.yaml
   - include:
       file: db/changelog/changes/06-modify-roles-name-to-varchar.yaml
+  - include:
+      file: db/changelog/changes/07-create-categories-table.yaml
+  - include:
+      file: db/changelog/changes/08-create-books-categories-table.yaml
+  - include:
+      file: db/changelog/changes/09-create-admin-user.yaml
+  - include:
+      file: db/changelog/changes/10-update-admin-password.yaml
