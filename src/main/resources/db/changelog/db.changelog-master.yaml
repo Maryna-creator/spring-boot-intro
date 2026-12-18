@@ -25,3 +25,7 @@ databaseChangeLog:
       file: db/changelog/changes/12-create-cart-items-table.yaml
   - include:
       file: db/changelog/changes/13-migrate-shopping-carts-to-maps-id.yaml
+  - include:
+      file: db/changelog/changes/14-create-orders-table.yaml
+  - include:
+      file: db/changelog/changes/15-create-order-items-table.yaml

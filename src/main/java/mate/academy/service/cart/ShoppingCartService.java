@@ -1,8 +1,8 @@
 package mate.academy.service.cart;
 
 import mate.academy.dto.cart.ShoppingCartDto;
-import mate.academy.dto.item.AddToCartRequestDto;
-import mate.academy.dto.item.UpdateCartItemRequestDto;
+import mate.academy.dto.cartitem.AddToCartRequestDto;
+import mate.academy.dto.cartitem.UpdateCartItemRequestDto;
 import mate.academy.model.User;
 
 public interface ShoppingCartService {
