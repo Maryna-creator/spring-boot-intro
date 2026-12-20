@@ -2,8 +2,8 @@ package mate.academy.service.cart;
 
 import lombok.RequiredArgsConstructor;
 import mate.academy.dto.cart.ShoppingCartDto;
-import mate.academy.dto.item.AddToCartRequestDto;
-import mate.academy.dto.item.UpdateCartItemRequestDto;
+import mate.academy.dto.cartitem.AddToCartRequestDto;
+import mate.academy.dto.cartitem.UpdateCartItemRequestDto;
 import mate.academy.exception.EntityNotFoundException;
 import mate.academy.mapper.CartItemMapper;
 import mate.academy.mapper.ShoppingCartMapper;

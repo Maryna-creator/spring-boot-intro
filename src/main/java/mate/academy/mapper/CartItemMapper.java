@@ -1,9 +1,9 @@
 package mate.academy.mapper;
 
 import mate.academy.config.MapperConfig;
-import mate.academy.dto.item.AddToCartRequestDto;
-import mate.academy.dto.item.CartItemResponseDto;
-import mate.academy.dto.item.UpdateCartItemRequestDto;
+import mate.academy.dto.cartitem.AddToCartRequestDto;
+import mate.academy.dto.cartitem.CartItemResponseDto;
+import mate.academy.dto.cartitem.UpdateCartItemRequestDto;
 import mate.academy.model.Book;
 import mate.academy.model.CartItem;
 import org.mapstruct.Mapper;
