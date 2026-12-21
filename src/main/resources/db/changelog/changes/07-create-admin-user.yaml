@@ -7,7 +7,7 @@ databaseChangeLog:
             tableName: users
             columns:
               - column: { name: email, value: "admin@example.com" }
-              - column: { name: password, value: "$2a$10$REPLACE_WITH_BCRYPT_HASH_HERE" }
+              - column: { name: password, value: "$2a$10$h/oMe1WPADK97k0JQo9uwO983A.iABWNSuYXNbH/Mxt8rOhgF99k6" }
               - column: { name: first_name, value: "Admin" }
               - column: { name: last_name, value: "User" }
         - insert:
