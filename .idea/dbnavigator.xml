@@ -11,19 +11,19 @@
   </component>
   <component name="DBNavigator.Project.DatabaseAssistantManager">
     <assistants>
-      <assistant-state connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
-        <tools />
-        <mcp-servers />
-      </assistant-state>
       <assistant-state connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" assistant-type="SELECT_AI" default-profile-name="" selected-chat-id="" availability="UNAVAILABLE" acknowledgement="NONE">
         <tools />
         <mcp-servers />
       </assistant-state>
-      <assistant-state connection-id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
+      <assistant-state connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
         <tools />
         <mcp-servers />
       </assistant-state>
       <assistant-state connection-id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" assistant-type="SELECT_AI" default-profile-name="" selected-chat-id="" availability="UNAVAILABLE" acknowledgement="NONE">
+        <tools />
+        <mcp-servers />
+      </assistant-state>
+      <assistant-state connection-id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" assistant-type="PUBLIC" default-profile-name="" selected-chat-id="" availability="AVAILABLE" acknowledgement="NONE" selected="true">
         <tools />
         <mcp-servers />
       </assistant-state>
@@ -40,23 +40,7 @@
   </component>
   <component name="DBNavigator.Project.DatabaseConsoleManager">
     <connection id="26a8a97e-67e5-4c33-b5c6-857f1880c69c">
-      <console name="Connection" type="STANDARD" schema="mysql" session="Main"><![CDATA[INSERT INTO test2.databasechangelog
-  (ID, AUTHOR, FILENAME, DATEEXECUTED, ORDEREXECUTED, EXECTYPE, MD5SUM, DESCRIPTION, COMMENTS, TAG, LIQUIBASE, CONTEXTS, LABELS, DEPLOYMENT_ID)
-VALUES
-  ('migrate-shopping-carts-to-maps-id',
-   'mate.academy',
-   'db/changelog/changes/13-migrate-shopping-carts-to-maps-id.yaml',
-   NOW(),
-   13,
-   'EXECUTED',
-   NULL,
-   'manual mark executed',
-   '',
-   NULL,
-   '4.24.0',
-   NULL,
-   NULL,
-   'manual-02');]]></console>
+      <console name="Connection" type="STANDARD" schema="mysql" session="Main"><![CDATA[COMMIT;]]></console>
     </connection>
     <connection id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" />
     <connection id="4ea3652f-c490-4883-a605-3149fd06449c" />
@@ -73,17 +57,18 @@ VALUES
   <component name="DBNavigator.Project.DatabaseSessionManager">
     <connection id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" />
     <connection id="8b7fc5ff-0e83-4fb7-9ed7-1678a214b263" />
+    <connection id="4ea3652f-c490-4883-a605-3149fd06449c" />
   </component>
   <component name="DBNavigator.Project.DatasetFilterManager">
     <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test2.orders" active-filter-id="" />
     <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test.booksss" active-filter-id="e458385b-685e-4c12-b0e5-4deaebfe4c4f">
       <filter id="e458385b-685e-4c12-b0e5-4deaebfe4c4f" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
     </filter-actions>
-    <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test2.users" active-filter-id="761b8d4a-af6b-42cd-b8d5-c23cfe55a4da">
-      <filter id="761b8d4a-af6b-42cd-b8d5-c23cfe55a4da" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
-    </filter-actions>
     <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test2.books_categories" active-filter-id="f8225be8-9fa5-4ef0-a2ac-e76806fdd3ec">
       <filter id="f8225be8-9fa5-4ef0-a2ac-e76806fdd3ec" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
+    </filter-actions>
+    <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test2.users" active-filter-id="761b8d4a-af6b-42cd-b8d5-c23cfe55a4da">
+      <filter id="761b8d4a-af6b-42cd-b8d5-c23cfe55a4da" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
     </filter-actions>
     <filter-actions connection-id="26a8a97e-67e5-4c33-b5c6-857f1880c69c" dataset="test.users" active-filter-id="06e1691e-454c-4073-9dd9-b7791dc339c2">
       <filter id="06e1691e-454c-4073-9dd9-b7791dc339c2" name="Filter" temporary="false" custom-name="false" type="basic" join-type="AND" />
@@ -168,7 +153,7 @@ VALUES
           <azure-token-tenant-id value="" />
           <azure-token-client-id value="" />
           <azure-token-client-certificate-file value="" />
-          <session-user value="root@localhost" />
+          <session-user value="root@172.18.0.1" />
         </database>
         <properties>
           <auto-commit value="false" />
@@ -264,7 +249,7 @@ VALUES
           <description value="" />
           <database-type value="MYSQL" />
           <config-type value="BASIC" />
-          <database-version value="26.1" />
+          <database-version value="8.0" />
           <driver-source value="BUNDLED" />
           <driver-library value="" />
           <driver value="" />
@@ -288,7 +273,7 @@ VALUES
           <azure-token-tenant-id value="" />
           <azure-token-client-id value="" />
           <azure-token-client-certificate-file value="" />
-          <session-user value="root@localhost" />
+          <session-user value="root@172.18.0.1" />
         </database>
         <properties>
           <auto-commit value="false" />
@@ -384,7 +369,7 @@ VALUES
           <description value="" />
           <database-type value="MYSQL" />
           <config-type value="BASIC" />
-          <database-version value="9999.0" />
+          <database-version value="8.0" />
           <driver-source value="BUNDLED" />
           <driver-library value="" />
           <driver value="" />
@@ -408,7 +393,7 @@ VALUES
           <azure-token-tenant-id value="" />
           <azure-token-client-id value="" />
           <azure-token-client-certificate-file value="" />
-          <session-user value="" />
+          <session-user value="root@172.18.0.1" />
         </database>
         <properties>
           <auto-commit value="false" />
